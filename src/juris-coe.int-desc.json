@@ -2,6 +2,9 @@
   "langs": {
     "de": [
       "abbrevs"
+    ],
+    "fr": [
+      "abbrevs"
     ]
   },
   "courts": {
@@ -23,6 +26,10 @@
         "de": {
           "abbrev": "EGMR",
           "name": "Europäischer Gerichtshof für Menschenrechte"
+        },
+        "fr": {
+          "abbrev": "CourEDH",
+          "name": "Cour européenne des droits de l'homme"
         }
       }
 

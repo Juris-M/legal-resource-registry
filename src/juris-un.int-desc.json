@@ -3,6 +3,9 @@
     "de": [
       "ui",
       "abbrevs"
+    ],
+    "fr": [
+      "abbrevs"
     ]
   },
   "courts": {
@@ -12,6 +15,10 @@
         "de": {
           "abbrev": "IGH",
           "name": "Internationaler Gerichtshof"
+        },
+        "fr": {
+          "abbrev": "CIJ",
+          "name": "Cour internationale de justice"
         }
       }
     },

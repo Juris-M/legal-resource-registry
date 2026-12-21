@@ -7,6 +7,9 @@
     "se": [
       "abbrevs",
       "ui"
+    ],
+    "fr": [
+      "abbrevs"
     ]
   },
   "courts": {
@@ -31,6 +34,10 @@
         "de": {
           "abbrev": "EuGH",
           "name": "Europäischer Gerichtshof"
+        },
+        "fr": {
+          "abbrev": "CJUE",
+          "name": "Cour de justice de l'Union européenne"
         },
         "se": {
           "name": "Europeiska unionens domstol"
